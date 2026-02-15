@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HeyWhatsApp</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>HeyWhatsApp</h2>
+      <div class="status-row">
+        <span class="status-dot" id="status-dot"></span>
+        <span class="status-text" id="status-text">Checking...</span>
+      </div>
+    </div>
+
+    <div class="settings">
+      <label class="toggle-row">
+        <span>Enabled</span>
+        <input type="checkbox" id="enabled" checked>
+      </label>
+      <label class="toggle-row">
+        <span>Auto-read new messages</span>
+        <input type="checkbox" id="auto-read">
+      </label>
+    </div>
+
+    <div class="commands">
+      <h3>Voice Commands</h3>
+      <p class="hint">Say <strong>"Hey WhatsApp"</strong> then:</p>
+      <ul>
+        <li>"Send a message to <em>John</em> saying <em>hello</em>"</li>
+        <li>"Read my messages"</li>
+        <li>"Read last message from <em>Sarah</em>"</li>
+      </ul>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

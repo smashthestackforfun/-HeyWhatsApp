@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HeyWhatsApp - Microphone Permission</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      text-align: center;
+      padding: 80px 20px;
+      background: #f0f2f5;
+      color: #1c1e21;
+    }
+    h1 { color: #128C7E; margin-bottom: 12px; }
+    p { color: #667781; margin-bottom: 32px; font-size: 15px; }
+    button {
+      padding: 14px 32px;
+      font-size: 16px;
+      cursor: pointer;
+      background: #25D366;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+    button:hover { background: #128C7E; }
+    .status { margin-top: 24px; font-size: 14px; }
+    .success { color: #25D366; }
+    .error { color: #ea0038; }
+  </style>
+</head>
+<body>
+  <h1>HeyWhatsApp needs microphone access</h1>
+  <p>Click the button below to grant microphone permission for voice commands.</p>
+  <button id="grant-btn">Grant Microphone Access</button>
+  <div class="status" id="status"></div>
+  <script src="mic-permission.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 320px;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  color: #1c1e21;
+  background: #fff;
+}
+
+.container {
+  padding: 16px;
+}
+
+.header {
+  margin-bottom: 16px;
+}
+
+.header h2 {
+  font-size: 18px;
+  color: #128C7E;
+  margin-bottom: 8px;
+}
+
+.status-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ccc;
+}
+
+.status-dot.active { background: #25D366; }
+.status-dot.inactive { background: #ea0038; }
+.status-dot.waiting { background: #f0b429; }
+
+.status-text {
+  font-size: 13px;
+  color: #667781;
+}
+
+.settings {
+  border-top: 1px solid #e9edef;
+  padding-top: 12px;
+  margin-bottom: 16px;
+}
+
+.toggle-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  cursor: pointer;
+}
+
+.toggle-row span {
+  font-size: 14px;
+}
+
+.commands {
+  border-top: 1px solid #e9edef;
+  padding-top: 12px;
+}
+
+.commands h3 {
+  font-size: 14px;
+  color: #128C7E;
+  margin-bottom: 8px;
+}
+
+.commands .hint {
+  font-size: 13px;
+  color: #667781;
+  margin-bottom: 8px;
+}
+
+.commands ul {
+  list-style: none;
+  padding: 0;
+}
+
+.commands li {
+  font-size: 12px;
+  color: #54656f;
+  padding: 4px 0;
+  padding-left: 12px;
+  position: relative;
+}
+
+.commands li::before {
+  content: "\2022";
+  position: absolute;
+  left: 0;
+  color: #25D366;
+}
+
+.commands em {
+  color: #128C7E;
+  font-style: normal;
+  font-weight: 500;
+}
